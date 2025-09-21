@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f2f5; 
+  display: flex; 
+  justify-content: center; 
+  align-items: flex-start; 
+  min-height: 100vh; 
+  padding: 20px;
+}
+
+.App {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.profile-form h2,
+.profile-view h2 {
+  margin-bottom: 20px;
+}
+
+.profile-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.profile-form input[type="file"],
+.profile-form textarea,
+.profile-form input[type="url"] {
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.profile-preview,
+.logo-preview,
+.profile-image {
+  display: block;
+  max-width: 100%;
+  max-height: 150px;
+  margin-top: 10px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.link-input {
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.add-link-button,
+.submit-button,
+.visit-button,
+.edit-button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-link-button:hover,
+.submit-button:hover,
+.visit-button:hover,
+.edit-button:hover {
+  background-color: #333;
+}
+
+.links-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.link-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.link-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.visit-button {
+  margin-left: auto;
+  min-width: 80px;
+}
+
+@media (max-width: 480px) {
+  .App {
+    max-width: 100%;
+    border-radius: 0;
+    padding: 15px;
+  }
+}
